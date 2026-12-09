@@ -13,10 +13,10 @@ export default function Header() {
             <a href="#intro">소개</a>
           </li>
           <li>
-            <a>출연진</a>
+            <a href="cast">출연진</a>
           </li>
           <li>
-            <a>리뷰</a>
+            <a href="review">리뷰</a>
           </li>
         </ul>
       </div>

@@ -5,7 +5,7 @@ export default function ReviewList(props: {
   avr: number | string;
 }) {
   return (
-    <div className="m-7">
+    <div id="review" className="m-7">
       <h1 className="flex mb-5 gap-4">
         <span className="text-2xl">
           <b>관객 리뷰 </b>

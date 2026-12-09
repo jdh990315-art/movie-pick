@@ -2,7 +2,7 @@ import type { CastMember } from "../types";
 
 export default function CastList(props: { cast?: CastMember[] }) {
   return (
-    <div className="m-7">
+    <div id="cast" className="m-7">
       <h1 className="mb-5 text-2xl">
         <b>출연진</b>
       </h1>
