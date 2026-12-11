@@ -1,7 +1,10 @@
-import { movie } from "../data/movies.ts";
+import type { Movie } from "../types";
 
-export default function MovieInfo(props: { avr: number | string }) {
-  const mainmovie = movie[0];
+export default function MovieInfo(props: {
+  avr: number | string;
+  movie: Movie;
+}) {
+  const mainmovie = props.movie;
   return (
     <>
       <div id="intro" className="flex m-7">

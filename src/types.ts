@@ -3,6 +3,8 @@
 export type Genre = "액션" | "코미디" | "드라마" | "미스테리";
 export type AgeRaiting = "ALL" | "12세" | "15세" | "19세";
 export type ShowStatus = "상영중" | "개봉예정" | "상영종료";
+export type LoadStatus = "loading" | "success" | "error";
+export type ViewMode = "list" | "detail";
 
 // 객체 타입
 // 영화 정보
@@ -20,6 +22,7 @@ export type Movie = {
   cast?: CastMember[]; // 출연진 설명
   review?: Review[]; // 관람객 리뷰
   synopsis?: string; // 줄거리
+  like: boolean;
 };
 
 export type CastMember = {
@@ -32,4 +35,10 @@ export type Review = {
   user_name: string; // 관람객 닉네임
   user_score: number; // 관람객 평점
   comment: string; // 관람객 평가
+};
+
+export type ReviewInput = {
+  user_name: string;
+  user_score: number;
+  comment: string;
 };

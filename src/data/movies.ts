@@ -30,6 +30,7 @@ export const movie: Movie[] = [
       ” 다음 날, 후임이라는 놈이 설오역에 도착하지만 어딘가 수상하다. 
       그렇게 찝찝한 기분으로 인수인계를 이어가던 두 사람 앞에 의문의 시신이 나타나는데... 
       “여기서 일어난 일 아무한테도 이야기 안 할게요.”`,
+    like: false,
   },
   {
     id: 2,
@@ -42,6 +43,7 @@ export const movie: Movie[] = [
     runtime: "117분",
     score: 4.5,
     director: "장항준",
+    like: false,
   },
   {
     id: 3,
@@ -54,6 +56,7 @@ export const movie: Movie[] = [
     runtime: "111분",
     score: 4.5,
     director: "이병헌",
+    like: false,
   },
   {
     id: 4,
@@ -66,5 +69,6 @@ export const movie: Movie[] = [
     runtime: "139분",
     score: 4.5,
     director: "최동훈",
+    like: false,
   },
 ];
